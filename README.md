@@ -1,10 +1,6 @@
 # 👋 Hi, I'm Diego Ramon
 
-Graduated in **Software Engineering**, I am currently focusing my studies and projects on developing applications using the **.NET** platform and the **C#** programming language.
-
-In this profile, you'll find projects aimed at practice, learning, and portfolio building, with a focus on **Web application development**. In the future, I also plan to publish **Desktop and Mobile projects**.
-
-My goal is to showcase my technical growth through well-structured projects, applying programming concepts, software development best practices, and system architecture principles.
+Graduated in **Software Engineering**, I am currently focusing my studies and projects on developing applications using the **.NET** platform and the **C#** programming language. In this profile, you'll find projects aimed at practice, learning, and portfolio building, with a focus on **Web application development**. In the future, I also plan to publish **Desktop and Mobile projects**. My goal is to showcase my technical growth through well-structured projects, applying programming concepts, software development best practices, and system architecture principles.
 
 ---
 
